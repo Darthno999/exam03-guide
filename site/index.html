@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guide de coaching pour réussir l'Exam Rank 03 (42) — exercices, stratégies, cas limites et simulateur.">
+  <meta name="theme-color" content="#0a0a1a">
+  <title>Exam 03 Coach — 42</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Mobile burger -->
+  <div class="burger" id="burger" aria-label="Menu" role="button" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" role="navigation" aria-label="Navigation principale">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">Exam 03 Coach</div>
+        <div class="sidebar-subtitle">42 — Cercle 3</div>
+      </div>
+
+      <nav>
+        <div class="nav-section">
+          <div class="nav-section-title">Principal</div>
+          <a class="nav-link" href="#/dashboard" data-route="/dashboard">
+            <span class="nav-icon">📊</span> Dashboard
+          </a>
+          <a class="nav-link" href="#/overview" data-route="/overview">
+            <span class="nav-icon">📋</span> Vue d'ensemble
+          </a>
+          <a class="nav-link" href="#/strategy" data-route="/strategy">
+            <span class="nav-icon">🎯</span> Stratégie
+          </a>
+        </div>
+
+        <div class="nav-section">
+          <div class="nav-section-title">Level 1</div>
+          <a class="nav-link" href="#/level1/gnl" data-route="/level1/gnl">
+            <span class="level-dot l1"></span> broken_GNL
+          </a>
+          <a class="nav-link" href="#/level1/filter" data-route="/level1/filter">
+            <span class="level-dot l1"></span> filter
+          </a>
+        </div>
+
+        <div class="nav-section">
+          <div class="nav-section-title">Level 2</div>
+          <a class="nav-link" href="#/level2/permutations" data-route="/level2/permutations">
+            <span class="level-dot l2"></span> permutations
+          </a>
+          <a class="nav-link" href="#/level2/rip" data-route="/level2/rip">
+            <span class="level-dot l2"></span> rip
+          </a>
+          <a class="nav-link" href="#/level2/nqueens" data-route="/level2/nqueens">
+            <span class="level-dot l2"></span> n_queens
+          </a>
+          <a class="nav-link" href="#/level2/powerset" data-route="/level2/powerset">
+            <span class="level-dot l2"></span> powerset
+          </a>
+        </div>
+
+        <div class="nav-section">
+          <div class="nav-section-title">Outils</div>
+          <a class="nav-link" href="#/tests" data-route="/tests">
+            <span class="nav-icon">🧪</span> Tests & Edge cases
+          </a>
+          <a class="nav-link" href="#/review" data-route="/review">
+            <span class="nav-icon">🔍</span> Revue de code
+          </a>
+          <a class="nav-link" href="#/simulator" data-route="/simulator">
+            <span class="nav-icon">⏱️</span> Simulateur
+          </a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="mainContent" role="main">
+      <div class="top-bar">
+        <h1 class="page-title" id="pageTitle">Dashboard</h1>
+        <div class="top-bar-actions">
+          <button class="btn-icon" id="searchBtn" aria-label="Rechercher (Ctrl+K)" title="Ctrl+K">🔍</button>
+          <div class="theme-toggle" id="themeToggle" role="switch" aria-label="Thème sombre/clair" tabindex="0">
+            <div class="toggle-icons"><span>🌙</span><span>☀️</span></div>
+          </div>
+        </div>
+      </div>
+      <div id="pageContent" class="animate-fade"></div>
+    </main>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal" role="dialog" aria-label="Recherche">
+      <div class="search-input-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" id="searchInput" placeholder="Rechercher un exercice, piège, concept..." autocomplete="off">
+        <span class="search-hint">ESC</span>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/state.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/overview.js"></script>
+  <script src="js/pages/strategy.js"></script>
+  <script src="js/pages/gnl.js"></script>
+  <script src="js/pages/filter.js"></script>
+  <script src="js/pages/permutations.js"></script>
+  <script src="js/pages/rip.js"></script>
+  <script src="js/pages/nqueens.js"></script>
+  <script src="js/pages/powerset.js"></script>
+  <script src="js/pages/tests.js"></script>
+  <script src="js/pages/review.js"></script>
+  <script src="js/pages/simulator.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
